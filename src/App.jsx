@@ -31,11 +31,12 @@ export default function App() {
         <>
             <div className="container">
                 <h1>Notes</h1>
-                <div className="input">
-                    <Input inputText={inputText} setInputText={setInputText} />
-                    <button className="add-note-btn" disabled={!canAddNote} onClick={addNoteHandler} style={{ marginLeft: "10px", height: "30px" }}>Add Note</button>
+                <div className="input" style={{display:"flex", flexDirection:"column", alignItems:"center"}}>
+                    <Input inputText={inputText} setInputText={setInputText} addNoteHandler={addNoteHandler} />
+                    <button className="add-note-btn" disabled={!canAddNote} onClick={addNoteHandler} style={{ margin: "10px", height: "30px" }}>Add Note</button>
                 </div>
                 <div className="notes-list">
+                    <h4>{`My Notes (${notes.length})`}</h4>
                     <Notes notes={notes} setNotes={setNotes} />
                 </div>
             </div>

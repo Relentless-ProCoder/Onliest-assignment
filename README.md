@@ -1,23 +1,48 @@
-# Notes App (React + Vite)
+# Notes App
 
-A simple notes app built with REACT + Vite
+A simple notes application built with React and Vite. It allows users to add, edit, delete, and store notes locally in the browser using localStorage.
 
-- Adding notes via an input box
-- Deleting notes
-- Editing existing notes (bonus)
-- Persisting notes in **Local Storage**
-- Preventing empty notes from being saved
-- Timestamps for each note (bonus)
-- Responsive UI with basic styling
+## Features
+
+* Add new notes
+* Edit existing notes
+* Delete notes
+* Save notes in localStorage so they remain after refresh
+* Automatically update note timestamp when edited
+
+## Tech Stack
+
+* React
+* Vite
+* JavaScript
+* CSS
+
+## Project Setup
+
+### Install dependencies
+
+npm install
+
+### Start development server
+
+npm run dev
+
+### Build for production
+
+npm run build
+
+## Project Structure
+
+
+src/
+ ├── components/
+ │   ├── Input.jsx
+ │   ├── Notes.jsx
+ │   └── NoteItem.jsx
+ │
+ ├── App.jsx
+ ├── App.css
+ └── main.jsx
 
 
 
-## How it works
-
-- Notes are stored as an array of objects in Local Storage under the key `notes_app.notes`.
-- Each note has:
-  - `id` (unique)
-  - `text` (the note content)
-  - `createdAt` (ISO timestamp)
-  - `updatedAt` (ISO timestamp)
-- The app reads saved notes on load and automatically updates Local Storage whenever notes change.
