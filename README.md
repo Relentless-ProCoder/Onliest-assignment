@@ -1,16 +1,23 @@
-# React + Vite
+# Notes App (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple notes app built with REACT + Vite
 
-Currently, two official plugins are available:
+- Adding notes via an input box
+- Deleting notes
+- Editing existing notes (bonus)
+- Persisting notes in **Local Storage**
+- Preventing empty notes from being saved
+- Timestamps for each note (bonus)
+- Responsive UI with basic styling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How it works
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Notes are stored as an array of objects in Local Storage under the key `notes_app.notes`.
+- Each note has:
+  - `id` (unique)
+  - `text` (the note content)
+  - `createdAt` (ISO timestamp)
+  - `updatedAt` (ISO timestamp)
+- The app reads saved notes on load and automatically updates Local Storage whenever notes change.
